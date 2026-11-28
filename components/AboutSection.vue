@@ -32,6 +32,17 @@ import { EVENT_DATA } from '~/data/event'
               <span class="font-display text-lg font-bold text-ink">{{ EVENT_DATA.tanggalTeks }}</span>
             </div>
           </div>
+
+          <div class="mt-6 flex items-center justify-center rounded-sm border-2 border-ink bg-mist p-6 shadow-[4px_4px_0_0_#14183A]">
+            <img
+              src="/maskot/about-city.webp"
+              alt="Maskot FTJ 2026 memegang hologram kota pintar"
+              width="560"
+              height="786"
+              loading="lazy"
+              class="h-56 w-auto object-contain sm:h-64"
+            />
+          </div>
         </div>
 
         <div class="space-y-6 font-sans text-base leading-relaxed text-ink/90 md:col-span-7 md:text-lg">
@@ -43,19 +54,22 @@ import { EVENT_DATA } from '~/data/event'
           </p>
 
           <div class="pt-4">
-            <h3 class="font-display text-xl font-bold text-ink">2 Cabang Kompetisi Utama</h3>
+            <h3 class="font-display text-xl font-bold text-ink">6 Cabang Lomba · 2 Kategori</h3>
             <div class="mt-4 grid gap-4 sm:grid-cols-2">
               <div class="rounded-sm border-2 border-ink bg-white p-5 shadow-[4px_4px_0_0_#2F5BFF]">
-                <span class="font-display text-lg font-bold text-ink">Web Development</span>
-                <p class="mt-2 font-sans text-sm text-ink-600">
-                  Membangun aplikasi berbasis web yang fungsional, responsif, dan menyelesaikan masalah nyata.
-                </p>
+                <span class="rounded-sm bg-azure px-2 py-0.5 font-sans text-xs font-bold uppercase text-white">Akademik</span>
+                <ul class="mt-3 space-y-1 font-sans text-sm text-ink-600">
+                  <li class="font-semibold text-ink">💻 Web Development</li>
+                  <li class="font-semibold text-ink">🎮 Game Development</li>
+                </ul>
               </div>
               <div class="rounded-sm border-2 border-ink bg-white p-5 shadow-[4px_4px_0_0_#FF5C4D]">
-                <span class="font-display text-lg font-bold text-ink">Game Development</span>
-                <p class="mt-2 font-sans text-sm text-ink-600">
-                  Mengembangkan game yang interaktif, memiliki gameplay kreatif, serta visual dan audio menarik.
-                </p>
+                <span class="rounded-sm bg-coral px-2 py-0.5 font-sans text-xs font-bold uppercase text-ink">Non-Akademik</span>
+                <ul class="mt-3 space-y-1 font-sans text-sm text-ink-600">
+                  <li class="font-semibold text-ink">⚽ Futsal</li>
+                  <li class="font-semibold text-ink">🏐 Voli &nbsp;·&nbsp; 🏸 Badminton</li>
+                  <li class="font-semibold text-ink">🏆 MLBB</li>
+                </ul>
               </div>
             </div>
           </div>

@@ -5,16 +5,27 @@ import { EVENT_DATA } from '~/data/event'
 <template>
   <section id="kontak" class="scroll-mt-20 border-b-2 border-ink bg-white px-6 py-20 md:py-28">
     <div class="mx-auto max-w-5xl">
-      <div class="max-w-2xl">
-        <span class="rounded-sm bg-signal px-3 py-1 font-sans text-xs font-bold uppercase tracking-wider text-ink">
-          Narahubung
-        </span>
-        <h2 class="mt-4 font-display text-4xl font-extrabold text-ink md:text-5xl">
-          Hubungi Panitia
-        </h2>
-        <p class="mt-3 font-sans text-base text-ink-600 md:text-lg">
-          Ada pertanyaan, konfirmasi kerja sama, atau kendala teknis? Jangan ragu menghubungi narahubung resmi kami.
-        </p>
+      <div class="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+        <div class="max-w-2xl">
+          <span class="rounded-sm bg-signal px-3 py-1 font-sans text-xs font-bold uppercase tracking-wider text-ink">
+            Narahubung
+          </span>
+          <h2 class="mt-4 font-display text-4xl font-extrabold text-ink md:text-5xl">
+            Hubungi Panitia
+          </h2>
+          <p class="mt-3 font-sans text-base text-ink-600 md:text-lg">
+            Ada pertanyaan, konfirmasi kerja sama, atau kendala teknis? Jangan ragu menghubungi narahubung resmi kami.
+          </p>
+        </div>
+
+        <img
+          src="/maskot/contact-call.webp"
+          alt="Maskot FTJ 2026 menyapa dan mengajak menghubungi panitia"
+          width="440"
+          height="694"
+          loading="lazy"
+          class="mx-auto h-36 w-auto shrink-0 object-contain md:mx-0 md:h-44"
+        />
       </div>
 
       <div class="mt-12 grid gap-6 sm:grid-cols-2">

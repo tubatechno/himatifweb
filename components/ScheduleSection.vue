@@ -13,11 +13,11 @@ import { SCHEDULE_LIST } from '~/data/schedule'
           Jadwal Pelaksanaan
         </h2>
         <p class="mt-3 font-sans text-base text-ink-600 md:text-lg">
-          Rangkaian acara selama 4 hari pelaksanaan Festival Teknologi Jawa Tengah 2026.
+          Rangkaian acara selama 3 hari pelaksanaan Festival Teknologi Jawa Tengah 2026 pada 3–5 Desember 2026 di Universitas Muhammadiyah PKU Surakarta.
         </p>
       </div>
 
-      <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="mt-12 grid gap-6 md:grid-cols-3">
         <div
           v-for="item in SCHEDULE_LIST"
           :key="item.tanggal"

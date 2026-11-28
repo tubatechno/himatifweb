@@ -4,20 +4,31 @@ import { FAQ_LIST } from '~/data/faq'
 
 <template>
   <section id="faq" class="scroll-mt-20 border-b-2 border-ink bg-mist px-6 py-20 md:py-28">
-    <div class="mx-auto max-w-4xl">
-      <div class="text-center">
+    <div class="mx-auto grid max-w-5xl gap-12 lg:grid-cols-12 lg:items-start">
+      <div class="text-center lg:sticky lg:top-24 lg:col-span-4 lg:text-left">
         <span class="rounded-sm bg-azure px-3 py-1 font-sans text-xs font-bold uppercase tracking-wider text-white">
           Bantuan Informasi
         </span>
         <h2 class="mt-4 font-display text-4xl font-extrabold text-ink md:text-5xl">
           Pertanyaan Umum (FAQ)
         </h2>
-        <p class="mx-auto mt-3 max-w-xl font-sans text-base text-ink-600 md:text-lg">
+        <p class="mx-auto mt-3 max-w-xl font-sans text-base text-ink-600 md:text-lg lg:mx-0">
           Jawaban atas pertanyaan mendasar seputar pelaksanaan dan teknis perlombaan FTJ 2026.
         </p>
+
+        <div class="mt-8 flex justify-center lg:justify-start">
+          <img
+            src="/maskot/faq-think.webp"
+            alt="Maskot FTJ 2026 sedang berpikir menjawab pertanyaan"
+            width="520"
+            height="994"
+            loading="lazy"
+            class="h-60 w-auto object-contain lg:h-72"
+          />
+        </div>
       </div>
 
-      <div class="mt-12 space-y-4">
+      <div class="space-y-4 lg:col-span-8">
         <details
           v-for="item in FAQ_LIST"
           :key="item.id"

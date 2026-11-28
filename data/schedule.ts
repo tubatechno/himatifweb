@@ -9,35 +9,27 @@ export interface ScheduleDay {
 
 export const SCHEDULE_LIST: ScheduleDay[] = [
   {
-    tanggal: '27 November 2026',
+    tanggal: '3 Desember 2026',
     labelHari: 'Hari 1',
-    kegiatan: 'Menyusul',
+    kegiatan: 'Pembukaan, Pameran Karya & Rangkaian Lomba',
     waktu: 'Menyusul',
-    lokasi: 'Menyusul',
-    status: 'Menyusul'
+    lokasi: 'Universitas Muhammadiyah PKU Surakarta',
+    status: 'Upcoming'
   },
   {
-    tanggal: '28 November 2026',
+    tanggal: '4 Desember 2026',
     labelHari: 'Hari 2',
-    kegiatan: 'Menyusul',
+    kegiatan: 'Rangkaian Lomba & Pameran Karya',
     waktu: 'Menyusul',
-    lokasi: 'Menyusul',
-    status: 'Menyusul'
+    lokasi: 'Universitas Muhammadiyah PKU Surakarta',
+    status: 'Upcoming'
   },
   {
-    tanggal: '29 November 2026',
+    tanggal: '5 Desember 2026',
     labelHari: 'Hari 3',
-    kegiatan: 'Menyusul',
+    kegiatan: 'Penilaian Juri, Final, Pengumuman & Penutupan',
     waktu: 'Menyusul',
-    lokasi: 'Menyusul',
-    status: 'Menyusul'
-  },
-  {
-    tanggal: '30 November 2026',
-    labelHari: 'Hari 4',
-    kegiatan: 'Menyusul',
-    waktu: 'Menyusul',
-    lokasi: 'Menyusul',
-    status: 'Menyusul'
+    lokasi: 'Universitas Muhammadiyah PKU Surakarta',
+    status: 'Upcoming'
   }
 ]
